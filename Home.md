@@ -19,6 +19,7 @@ El sistema estará diseñado para facilitar la gestión administrativa del negoc
 - Quién realizó el trabajo.
 - Evidencias visuales del proceso.
 
+
 ## 👥 Integrantes del Proyecto
 
 | Nombre | Papel en el Proyecto | Responsabilidades |
