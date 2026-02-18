@@ -1,8 +1,16 @@
 Descripción producto
 
 
-Integrantes
-jgutierrezm14@ucentral.edu.co
+#### GENERALIDADES ####
+[Descripción](Descripción)
+***
+#### ANALISIS ####
+[Requerimientos](Requerimientos)
+[Historias Usuario](historias_usuario)
+***
+#### DISEÑO ####
+[Prototipo](Prototipo)
+***
 
 ## 👥 Integrantes del Proyecto
 
