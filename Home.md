@@ -1,4 +1,4 @@
-## 📌Descripción del producto
+## 📌 Descripción del producto
 
 Se desarrollará un portal web para llevar la contabilidad de Wrap House.  
 El sistema permitirá registrar cada motocicleta trabajada, el tipo de servicio realizado, el valor del trabajo, el empleado responsable y agregar imágenes de referencia.
