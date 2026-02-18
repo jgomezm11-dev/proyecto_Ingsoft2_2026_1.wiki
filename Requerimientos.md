@@ -3,7 +3,7 @@
 ***
 |Ingeniero de RQ| Usuario Funcional | Revisado | Fecha |
 |-|-|-|-|
-|Elsa Patero|Eldoc Thor|SI|08/26/2026|
+|Elsa Patero|Eldoc Thor|||
 
 
 
