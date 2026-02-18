@@ -1,1 +1,4 @@
 Descripción producto
+
+
+Integrantes
