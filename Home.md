@@ -10,7 +10,7 @@ La plataforma ayudará a organizar la información financiera y operativa del ne
 
 | Nombre | Papel en el Proyecto | Responsabilidades |
 |--------|----------------------|-------------------|
-| Javier Gutiérrez | Líder Técnico | Desarrollo backend, documentación y pruebas |
+| Javier Gutiérrez | Líder Técnico | jgutierrezm14@ucentral.edu.co |
 | Johan Sebastian Gomez Muñoz | Dev| jgomezm11@ucentral.edu.co |
 
 
