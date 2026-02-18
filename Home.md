@@ -1,23 +1,9 @@
-## 📌 Descripción del Producto
+## Descripción del producto
 
-El proyecto consiste en el desarrollo de un **portal web contable** para la empresa Wrap House, orientado a optimizar el registro, control y seguimiento de los servicios realizados en el taller.
+Se desarrollará un portal web para llevar la contabilidad de Wrap House.  
+El sistema permitirá registrar cada motocicleta trabajada, el tipo de servicio realizado, el valor del trabajo, el empleado responsable y agregar imágenes de referencia.
 
-La plataforma permitirá:
-
-- Registrar cada motocicleta intervenida.
-- Especificar el tipo de trabajo realizado (wrap, diseño, instalación, etc.).
-- Asociar imágenes de referencia del antes y después del servicio.
-- Registrar el valor del servicio.
-- Identificar el trabajador responsable del trabajo.
-- Llevar un control contable organizado y centralizado.
-
-El sistema estará diseñado para facilitar la gestión administrativa del negocio, permitiendo al contador visualizar de manera clara:
-
-- Qué motos se trabajaron.
-- Qué servicio se realizó.
-- Cuánto se cobró.
-- Quién realizó el trabajo.
-- Evidencias visuales del proceso.
+La plataforma ayudará a organizar la información financiera y operativa del negocio, facilitando el control y seguimiento de los servicios realizados.
 
 
 ## 👥 Integrantes del Proyecto
