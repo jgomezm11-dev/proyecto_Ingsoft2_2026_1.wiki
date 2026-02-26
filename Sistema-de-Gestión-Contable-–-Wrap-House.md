@@ -51,6 +51,14 @@ Brindar a Wrap House una herramienta digital que permita:
 | Javier Alberto Gutiérrez Mendoza | Líder Técnico      | Diseño de arquitectura, modelado de base de datos, coordinación del desarrollo | [[jgutierrezm14@ucentral.edu.co](mailto:jgutierrezm14@ucentral.edu.co)](mailto:jgutierrezm14@ucentral.edu.co) |
 | Johan Sebastian Gomez Muñoz      | Desarrollador      | Implementación del sistema, desarrollo de módulos, pruebas funcionales         | [[jgomezm11@ucentral.edu.co](mailto:jgomezm11@ucentral.edu.co)](mailto:jgomezm11@ucentral.edu.co)         |
 
+---
 
+Si quieres, puedo ayudarte a agregar:
 
+* 📌 Alcance del proyecto
+* 📌 Justificación
+* 📌 Problema a resolver
+* 📌 Objetivos específicos
+* 📌 Cronograma
 
+Dime cuál necesitas agregar ahora 🚀
