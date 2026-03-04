@@ -1,4 +1,4 @@
-## Sistema Web de Gestión Contable y Operativa – Wrap House
+## CRM Contable y Operativo – Wrap House
 
 
 ## Descripción del producto
