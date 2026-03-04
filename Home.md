@@ -1,4 +1,4 @@
-## CRM Contable y Operativo – Wrap House
+## Wrap House CRM
 
 
 ## Descripción del producto
