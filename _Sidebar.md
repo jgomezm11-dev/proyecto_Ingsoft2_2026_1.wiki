@@ -1,5 +1,5 @@
 #### GENERALIDADES ####
-[Sistema-de-Gestión-Contable-–-Wrap-House](Descripción)
+[Descripción](Sistema-de-Gestión-Contable-–-Wrap-House)
 ***
 #### ANALISIS ####
 [Requerimientos](Requerimientos)
