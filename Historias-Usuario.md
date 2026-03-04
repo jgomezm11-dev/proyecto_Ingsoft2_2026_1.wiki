@@ -1,4 +1,4 @@
-# 👤 HISTORIAS DE USUARIO
+# Historia de usuario
 
 ### Historia 1 – Control de Ganancia
 
