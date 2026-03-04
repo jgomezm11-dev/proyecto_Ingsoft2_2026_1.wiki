@@ -1,5 +1,5 @@
 
-# 🎨 DISEÑO
+# DISEÑO
 
 ## Arquitectura
 
