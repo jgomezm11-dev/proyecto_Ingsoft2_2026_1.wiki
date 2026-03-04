@@ -1,4 +1,4 @@
-# 📊 ANÁLISIS
+# ANÁLISIS
 
 ## Requisitos Funcionales
 
