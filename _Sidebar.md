@@ -1,5 +1,5 @@
 #### GENERALIDADES ####
-[Descripción](WRAP-HOUSE-–-Sistema-de-Gestión-Contable-y-Operativa*)
+[Descripción](WRAP-HOUSE-–-Sistema-de-Gestión-Contable-y-Operativa)
 ***
 #### ANALISIS ####
 [Requerimientos](Requerimientos)
