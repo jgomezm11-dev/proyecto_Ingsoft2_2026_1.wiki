@@ -1,5 +1,3 @@
-# Requisitos del Sistema
-
 ## Tabla de Requisitos
 
 ## Requisitos de Registro y Servicios
