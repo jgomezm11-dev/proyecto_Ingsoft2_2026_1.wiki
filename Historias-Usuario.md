@@ -18,7 +18,6 @@
 - m = mediano  
 - l = grande
 
-## Matriz de Trazabilidad
 
 # Matriz de Trazabilidad
 
