@@ -6,7 +6,7 @@
 | [HU004](HU004-Registrar-servicio) | Registrar servicio | m | Alta | @ |
 | [HU005](HU005-Registrar-trabajo-de-wrap) | Registrar trabajo de wrap | m | Media | @ |
 | [HU006](HU006-Control-de-ganancia) | Control de ganancia | s | Alta | @ |
-| [HU007](HU007-Servicio-más-rentable) | Servicio más rentable | s | Media | @ |
+| [HU007](HU007-Servicio-Más-Rentable) | Servicio más rentable | s | Media | @ |
 | [HU008](HU008-Ver-ingresos-diarios) | Ver ingresos diarios | s | Alta | @ |
 
 **PU = Puntos de Usuario (estimación relativa de esfuerzo)**  
