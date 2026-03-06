@@ -13,3 +13,20 @@ Caso de Uso: Registro Moto
 | Postcondiciones    | El vehículo queda registrado y asociado al cliente                                                                                       |
 | Mockup             | N/A                                                                                                                                      |
 
+
+## Flujo
+
+| Actor                                           | Sistema                                   |
+| ----------------------------------------------- | ----------------------------------------- |
+| 1. El usuario selecciona **Registrar vehículo** |                                           |
+| 2. Selecciona el cliente propietario            |                                           |
+| 3. Ingresa los datos del vehículo               |                                           |
+|                                                 | 4. El sistema valida los datos            |
+|                                                 | 5. Guarda el vehículo en la base de datos |
+|                                                 | 6. Muestra mensaje de registro exitoso    |
+
+## Excepciones
+
+| Paso                  | Solución                                                     |
+| --------------------- | ------------------------------------------------------------ |
+| 3. La placa ya existe | Mostrar mensaje indicando que el vehículo ya está registrado |
