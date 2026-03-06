@@ -13,6 +13,8 @@
 | **Postcondiciones**| El cliente queda registrado en la base de datos |
 | **Mockup**         | N/A |## Flujo Principal
 
+## Flujo
+
 | Actor | Sistema |
 |------|--------|
 | 1. El usuario selecciona **Registrar cliente** | |
@@ -21,9 +23,10 @@
 | | 4. Guarda la información en la base de datos |
 | | 5. Muestra mensaje de registro exitoso |
 
-## Flujos Alternativos
+## Excepciones
 
 | Paso | Solución |
 |-----|----------|
 | 3. Datos incompletos | Mostrar mensaje indicando que todos los campos son obligatorios |
 | 4. Error en la base de datos | Mostrar mensaje de error al usuario |
+
