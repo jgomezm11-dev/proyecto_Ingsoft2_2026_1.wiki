@@ -1,4 +1,4 @@
-Caso de Uso: Registro Instalador
+## Caso de Uso: Registro Instalador
 
 | Campo              | Información                                                                                       |
 | ------------------ | ------------------------------------------------------------------------------------------------- |
