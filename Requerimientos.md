@@ -16,3 +16,13 @@
 | RQ-10 | Al registrar un servicio, el sistema debe calcular automáticamente la utilidad bruta del servicio restando el costo del material al precio del servicio. | @Vinni | Lorenzo |
 | RQ-11 | El sistema debe calcular automáticamente la comisión del instalador basándose en un porcentaje definido (por defecto 25%), el cual puede variar dependiendo del tipo de servicio. | @Vinni | Lorenzo |
 | RQ-12 | El sistema debe calcular automáticamente la utilidad neta del servicio restando la comisión del instalador a la utilidad bruta. | @Vinni | Lorenzo |
+
+
+## Requisitos de Reportes y Control del Negocio
+
+| Código | Descripción | Rol | Usuario Funcional |
+|------|-------------|------|-------------------|
+| RQ-13 | El sistema debe permitir visualizar la ganancia obtenida por cada servicio realizado a una moto o vehículo, mostrando el precio del servicio, el costo de materiales, la comisión del instalador y la utilidad neta obtenida. | @Vinni | Lorenzo |
+| RQ-14 | El sistema debe permitir generar un reporte que muestre qué tipo de servicio genera mayor utilidad para el negocio, considerando la suma de utilidades obtenidas por cada tipo de servicio registrado. | @Vinni | Lorenzo |
+| RQ-15 | El sistema debe calcular automáticamente la comisión del instalador correspondiente al 25% de la utilidad generada por cada servicio realizado, permitiendo consultar el total acumulado para el pago semanal de cada instalador. | @Vinni | Lorenzo |
+| RQ-16 | El sistema debe permitir visualizar el total de ingresos generados por día, mostrando los servicios realizados y el monto total recibido para facilitar el control diario del flujo de caja. | @Vinni | Lorenzo |
