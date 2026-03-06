@@ -1,5 +1,3 @@
-## Casos de Uso
-
 | Código | Nombre corto | Prioridad |
 |------|---------------|-----------|
 | CU01 | Registrar cliente | Alta |
