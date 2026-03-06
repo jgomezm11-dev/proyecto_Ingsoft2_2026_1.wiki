@@ -1,5 +1,3 @@
-## Tabla de Requerimientos
-
 ## Requerimientos de Registro y Servicios
 | Código | Descripción | Rol | Usuario Funcional |
 |------|-------------|------|-------------------|
