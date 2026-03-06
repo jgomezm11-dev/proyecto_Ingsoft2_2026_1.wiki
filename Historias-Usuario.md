@@ -1,5 +1,3 @@
-## Historias de Usuario
-
 | Código | Nombre | PU | Prioridad | Responsable |
 |------|------|------|------|------|
 | HU001 | Registro Cliente | s | Alta | @ |
