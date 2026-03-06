@@ -1,6 +1,6 @@
 | Campo | Descripción |
 |------|-------------|
-| **Identificador** | HU004 |
+| **Identificador** | HU003 |
 | **Nombre** | Registrar trabajo de wrap |
 | **Descripción** | Como **administrador** quiero **registrar un trabajo de wrap asociando la motocicleta, el instalador y el valor del servicio** para **llevar control de los trabajos realizados y del personal encargado de cada servicio**. |
 | **Criterios de aceptación** | * El sistema debe permitir **seleccionar una motocicleta previamente registrada**.<br>* El sistema debe permitir **seleccionar un instalador registrado**.<br>* El sistema debe permitir ingresar el **tipo de servicio de wrap** (wrap completo, parcial, detalles, etc.).<br>* El sistema debe permitir ingresar el **valor cotizado del trabajo**.<br>* El sistema debe permitir registrar la **fecha del trabajo**.<br>* El sistema debe **crear el trabajo de wrap asociando la motocicleta y el instalador seleccionado**.<br>* El trabajo registrado debe **aparecer en la lista de trabajos realizados**.<br>* El sistema debe **validar que exista la motocicleta y el instalador antes de registrar el trabajo**.<br>* Si falta algún dato obligatorio, el sistema debe **mostrar un mensaje de error**. |
