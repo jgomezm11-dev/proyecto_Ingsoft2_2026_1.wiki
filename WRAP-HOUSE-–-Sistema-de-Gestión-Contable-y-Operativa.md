@@ -1,5 +1,3 @@
-GENERALIDADES
-
 ## Descripción
 
 El proyecto **WRAP HOUSE – Sistema de Gestión Contable y Operativa** es una aplicación web desarrollada en red local, orientada al control financiero y organización operativa del negocio Wrap House, especializado en diseño y protección para motocicletas y vehículos.
