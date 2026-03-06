@@ -27,6 +27,6 @@
 
 | Paso | Solución |
 |-----|----------|
-| 3. Datos incompletos | Mostrar mensaje indicando que todos los campos son obligatorios |
-| 4. Error en la base de datos | Mostrar mensaje de error al usuario |
+| 1. Datos incompletos | Mostrar mensaje indicando que todos los campos son obligatorios |
+| 2. Error en la base de datos | Mostrar mensaje de error al usuario |
 
