@@ -2,6 +2,7 @@
 
 ## Tabla de Requisitos
 
+## Requisitos de Registro y Servicios
 | Código | Descripción | Rol | Usuario Funcional |
 |------|-------------|------|-------------------|
 | RQ-01 | El sistema debe permitir registrar clientes almacenando su información básica: nombre completo, teléfono, cédula y dirección. El usuario debe poder crear nuevos clientes y consultar su información posteriormente para asociarla a vehículos o servicios. | @Vinni | Lorenzo |
