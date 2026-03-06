@@ -1,13 +1,13 @@
 | Código | Nombre | PU | Prioridad | Responsable |
 |------|------|------|------|------|
-| HU001 | Registro Cliente | s | Alta | @ |
-| HU002 | Registro Moto | s | Alta | @ |
-| HU003 | Registro Instalador | s | Media | @ |
-| HU004 | Registrar servicio | m | Alta | @ |
-| HU005 | Registrar trabajo de wrap | m | Media | @ |
-| HU006 | Control de ganancia | s | Alta | @ |
-| HU007 | Servicio más rentable | s | Media | @ |
-| HU008 | Ver ingresos diarios | s | Alta | @ |
+| [HU001](HU001-Registrar-Cliente) | Registro Cliente | s | Alta | @ |
+| [HU002](HU002-Registro-Moto) | Registro Moto | s | Alta | @ |
+| [HU003](HU003-Registro-Instalador) | Registro Instalador | s | Media | @ |
+| [HU004](HU004-Registrar-servicio) | Registrar servicio | m | Alta | @ |
+| [HU005](HU005-Registrar-trabajo-de-wrap | Registrar trabajo de wrap | m | Media | @ |
+| [HU006](HU006-Control-de-ganancia) | Control de ganancia | s | Alta | @ |
+| [HU007](HU007-Servicio-más-rentable) | Servicio más rentable | s | Media | @ |
+| [HU008](HU008-Ver-ingresos-diarios) | Ver ingresos diarios | s | Alta | @ |
 
 **PU = Puntos de Usuario (estimación relativa de esfuerzo)**  
 
